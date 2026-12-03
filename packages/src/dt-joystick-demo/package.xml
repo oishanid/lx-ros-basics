@@ -4,7 +4,7 @@
   <description>
   My first Catkin package in Duckietown.
   </description>
-  <maintainer email="YOUR_EMAIL@EXAMPLE.COM">YOUR_FULL_NAME</maintainer>
+  <maintainer email="deyoishani25@gmail.com">Oishani Dey</maintainer>
   <license>None</license>
 
   <buildtool_depend>catkin</buildtool_depend>
